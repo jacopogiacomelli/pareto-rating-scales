@@ -32,7 +32,7 @@ This repository provides deterministic algorithms and analytical approximations 
     │   ├── objectives.py           # Quantile-space objectives, O(1) prefix sums, tridiagonal Hessians
     │   ├── solvers.py              # Algorithms 1 & 2 (layered-DAG DP) and Proposition 4 LASSO solvers
     │   └── metrics.py              # Out-of-sample risk/economic metrics, fairness bootstrap CIs, 2D HV
-    ├── data/                       # Place UCI Taiwan Credit Card Default dataset here
+    ├── data/                       # UCI Taiwan Credit Card Default dataset
     └── results/                    # Precomputed CSV outputs and summary_diagnostics.json
 
 ## Installation
